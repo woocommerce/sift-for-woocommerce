@@ -31,9 +31,6 @@
     "@wordpress/env": {
       "rimraf@<6.1.4": "^6.1.4"
     },
-    "@wp-playground/storage": {
-      "isomorphic-git@<1.38.6": "^1.38.6"
-    },
     "copy-webpack-plugin": {
       "serialize-javascript@<7.1.4": "^7.1.4"
     },
